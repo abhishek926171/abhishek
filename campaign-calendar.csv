@@ -1,0 +1,31 @@
+Day,Phase,Platform,Format,Content or activity,Objective,CTA,KPI
+1,Tease,Instagram,Reel,Campaign teaser: a day in motion,Awareness,Follow StrideX,Reach and video views
+2,Tease,Instagram,Stories,Poll: where does your day take you?,Engagement,Vote now,Story interactions
+3,Tease,Facebook,Post,Brand introduction and tagline,Awareness,Learn more,Reach
+4,Tease,Instagram,Reel,Outfit transitions with everyday sneaker styling,Awareness,S catch the reveal,Video completion
+5,Tease,LinkedIn,Post,Fictional brand mission and launch announcement,Credibility,Visit launch page,Engagement
+6,Tease,Instagram,Stories,Countdown and question sticker,Engagement,Set reminder,Story interactions
+7,Tease,Google Ads,Search,Build and QA keyword campaign and conversion tracking,Readiness,Explore collection,Tracking QA
+8,Launch,Instagram,Reel,Hero product reveal: One pair. Every plan.,Awareness,Discover StrideX,Reach and CTR
+9,Launch,Facebook,Carousel,Product angles and key details,Consideration,View details,CTR
+10,Launch,Google Ads,Search,Activate high-intent sneaker keywords,Conversion,Shop now,Search conversions
+11,Launch,Creator,Short video,Creator try-on and honest first impressions,Trust,Explore the fit,Views and tracked visits
+12,Launch,Instagram,Stories,Size guide and FAQ,Consideration,Find your size,Link clicks
+13,Launch,Facebook,Ad,Launch offer creative (if approved),Conversion,Shop collection,Add-to-cart
+14,Launch,Instagram,Live,Product Q&A session,Consideration,Ask a question,Questions and visits
+15,Engage,Instagram,Carousel,Three ways to style StrideX,Engagement,Save this post,Saves
+16,Engage,Creator,Reel,Day-in-the-life styling feature,Trust,See the collection,Engagement
+17,Engage,Facebook,Post,Fit and sizing explainer,Consideration,Read size guide,Landing-page views
+18,Engage,Instagram,Stories,Audience style poll,Engagement,Choose your look,Interactions
+19,Engage,Google Ads,Search,Review search terms and add negatives,Efficiency,Shop now,CTR and CPA
+20,Engage,Instagram,UGC prompt,Invite audience to share everyday style,Community,Use campaign hashtag,UGC entries
+21,Engage,Facebook,Retargeting,Product detail reminder to eligible site visitors,Consideration,Return to collection,Return visits
+22,Convert,Instagram,Reel,Best-performing creative variation,Conversion,Shop now,CTR and purchases
+23,Convert,Google Ads,Search,Optimise bids and ad copy using results,Conversion,Shop collection,CPA
+24,Convert,Facebook,Carousel,Product details and transparent returns information,Conversion,View details,Add-to-cart
+25,Convert,Creator,Story,Creator reminder with disclosure,Trust,Explore StrideX,Tracked visits
+26,Convert,Instagram,Stories,FAQ: shipping, sizing and returns,Conversion,Read FAQs,Link clicks
+27,Convert,Facebook,Retargeting,Cart reminder where consent and platform rules allow,Conversion,Complete checkout,Purchases
+28,Convert,Google Ads,Search,Review keyword and landing-page performance,Efficiency,Shop now,Conversion rate
+29,Convert,Instagram,Post,Campaign highlights and community content,Retention,Follow StrideX,Engagement
+30,Convert,All channels,Report,Compile results and lessons learned,Measurement,Review dashboard,Final KPI report
